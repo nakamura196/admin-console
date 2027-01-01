@@ -7,7 +7,8 @@
     "brace-expansion@1.1.18": "^1.1.21",
     "@node-minify/core": {
       "glob": "^13.0.0"
-    }
+    },
+    "ws": "^8.23.4"
   },
   "scripts": {
     "config:generate": "node scripts/generate-config.js",
